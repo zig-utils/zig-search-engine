@@ -68,6 +68,16 @@ const search_engine = b.dependency("search_engine", .{ .target = target, .optimi
 exe.root_module.addImport("search-engine", search_engine.module("search-engine"));
 ```
 
+## Community
+
+For help, discussion about best practices, or any other conversation that would benefit from being searchable:
+
+[Discussions on GitHub](https://github.com/zig-utils/zig-search-engine/discussions)
+
+For casual chit-chat with others using this package:
+
+[Join the Stacks Discord Server](https://stacksjs.com/discord)
+
 ## License
 
 MIT
